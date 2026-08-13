@@ -46,7 +46,16 @@ cd IV-Fit
 3.  Run the app on an emulator or physical device.
 
 ## 📸 Screenshots
-*(Add screenshots of your Dashboard, Profile Setup, and Stats screens here)*
+
+Here is a glimpse of the app in action:
+
+| **Sign In** | **Dashboard** |
+|:---:|:---:|
+| ![Sign In Screen](screenshots/sign_in.jpg) | ![Dashboard / Home](screenshots/dashboard.jpg) |
+
+| **Height Setup** | **Settings & Profiles** |
+|:---:|:---:|
+| ![Height Setup](screenshots/height_setup.jpg) | ![Settings Tab](screenshots/settings.jpg) |
 
 ## 📄 License
 This project is licensed under the MIT License.
